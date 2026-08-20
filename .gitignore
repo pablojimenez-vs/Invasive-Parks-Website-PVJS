@@ -1,2 +1,5 @@
 Invasive-Parks-Website/
 ramsey-parks-species/
+
+/.quarto/
+**/*.quarto_ipynb
