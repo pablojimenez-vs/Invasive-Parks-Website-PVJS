@@ -1,0 +1,14 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - assets/**
+
+website:
+  title: "Native and Invasive Species in Ramsey County Parks"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false

@@ -1,0 +1,102 @@
+---
+title: "index"
+format: html
+---
+
+---
+title: "Native and Invasive Species in Ramsey County Parks"
+---
+
+<div class="hero-image"> <img src="assets/images/park-native-landscape.jpg" alt="Native vegetation in a Minnesota park"> </div> 
+
+## Plants Shape the Places Around Us
+
+Plants can tell a lot about the environment and the community they are in as well as explaining its past. The type of plants in green spaces such as parks matter due to the interaction that they have with people and their role in improving public health, social capital and resilience of communities. 
+
+As part of a research project analysis done for Dovetail Partners, this map aims to be a resource people can have to take care of their garden, median, park, etc and correctly take weed these spaces
+
+## What are Invasive Species?
+
+They are plants that are not endemic from a location and that due to the similar conditions of their place of origin they spread dangerously without control. Affecting other plants growth and altering the environment that they are introduced to. Moreover, these plants besides overtaking spaces have also demonstrated to deteriorate the soil quality of the place they overtake, making the soil in the long run less eroded and capable to mantain other plants in the future. 
+
+<div class="section-image"> <img src="assets/images/invasive-species.jpg" alt="Example of invasive vegetation in Minnesota"> <p class="image-caption"> Invasive plants can spread into natural areas and compete with native vegetation. </p> </div>
+
+
+## Exploring Invasive Species in Ramsey County Parks
+
+This project examines recorded terrestrial invasive plant species within four
+Ramsey County parks: Battle Creek Regional Park, Long Lake Regional Park,
+Rice Creek Trail Corridor, and Vadnais/Snail Lake Regional Park.
+
+Click a park boundary on the map to see the number of invasive-species observations recorded there and the most frequently recorded species. Individual observation points can also be selected for additional information.
+
+
+## Interactive Invasive Species Map
+
+```{=html}
+<iframe
+  src="assets/invasive_parks_map.html"
+  width="100%"
+  height="750"
+  style="border:0; border-radius:10px;"
+  title="Interactive invasive species map">
+</iframe>
+```
+
+## Why Does Removing Invasive Vegetation Matter?
+
+Managing invasive plants can help protect the ecological functions of parks and other urban green spaces.
+
+Removing invasive vegetation can:
+
+* **Give native plants room to recover.** Dense invasive vegetation can prevent native plants and tree seedlings from becoming established.
+* **Protect wildlife habitat.** Native insects, birds, and other animals often depend on native vegetation for food, shelter, and reproduction.
+* **Maintain plant diversity.** Controlling species that form dense stands can help prevent a landscape from becoming dominated by only a few plants.
+* **Protect long-term ecosystem function.** Invasive plants can alter soil conditions, nutrient cycling, erosion, and other ecological processes.
+
+Replanting and maintaining appropriate native vegetation are important parts of long-term invasive-species management.
+
+## Why Are Native Species Important?
+
+Native plants are species that occur naturally in a region and have developed relationships with the surrounding climate, soils, wildlife, insects, and other organisms.
+
+Because they are adapted to Minnesota conditions, native plants can provide important benefits in parks, yards, gardens, boulevards, and other planted spaces.
+
+<div class="section-image">
+  <img
+    src="assets/images/native-pollinators.jpg"
+    alt="Native Minnesota flowers supporting pollinators">
+  <p class="image-caption">
+    Native vegetation can provide food and habitat for pollinators and other wildlife.
+  </p>
+</div>
+
+Native plants can:
+
+* **Support wildlife and pollinators.** Native plants provide nectar, pollen, seeds, shelter, and host plants.
+* **Support healthy soils.** Their extensive root systems can help stabilize soil and improve its structure.
+* **Reduce erosion and runoff.** Native vegetation can help water enter and remain in the soil.
+* **Create resilient landscapes.** Many native species are adapted to local climate and environmental conditions.
+* **Provide alternatives to invasive plants.** Native species can help restore landscapes after invasive-species management.
+
+## Learn More
+
+If you want to know more about landcaping and more...
+
+### Minnesota Department of Natural Resources
+
+**[Visit the Minnesota DNR Invasive Terrestrial Plants resource →](https://www.dnr.state.mn.us/invasives/terrestrialplants/index.html)**
+
+### University of Minnesota Extension
+
+**[Explore University of Minnesota Extension Native Plants resources →](https://extension.umn.edu/find-plants/native-plants)**
+
+### Minnesota Department of Agriculture
+
+**[Explore the Minnesota Noxious and Invasive Weed Program →](https://www.mda.state.mn.us/noxious-invasive-weed-program)**
+
+## About the Data
+
+The map represents **recorded invasive-species observations from the available dataset**, not a complete survey of every invasive plant occurring within each park.
+
+Differences in the number of observations among parks may partly reflect differences in survey effort, reporting, timing, or data availability. Therefore, the observation counts presented in the map should be interpreted as **records in the available dataset rather than estimates of actual invasive-species abundance**.
