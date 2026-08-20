@@ -127,8 +127,152 @@ Invasive plants can spread into natural areas and compete with native vegetation
 </section>
 <section id="interactive-invasive-species-map" class="level2">
 <h2 class="anchored" data-anchor-id="interactive-invasive-species-map">Interactive Invasive Species Map</h2>
-<iframe src="assets/invasive_parks_map.html" width="100%" height="750" style="border:0; border-radius:10px;" title="Interactive invasive species map">
-</iframe>
+<style>
+/* Map container */
+.map-wrapper {
+  width: 100%;
+  margin: 1rem 0;
+}
+
+.map-wrapper iframe {
+  width: 100%;
+  height: 750px;
+  border: 0;
+  border-radius: 10px;
+}
+
+/* Legend moved below the map */
+#legend-below-map {
+  margin: 14px 0 28px 0;
+  padding: 16px 18px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: white;
+}
+
+#legend-below-map .legend-title {
+  font-weight: 700;
+  font-size: 1rem;
+  margin-bottom: 12px;
+}
+
+#legend-below-map .legend-content {
+  columns: 3;
+  column-gap: 28px;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+/* Leaflet legend color squares */
+#legend-below-map i {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 7px;
+  opacity: 0.9;
+}
+
+/* Full-screen map link */
+.map-fullscreen-link {
+  text-align: right;
+  margin-top: 8px;
+  margin-bottom: 12px;
+}
+
+.map-fullscreen-link a {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Phone layout */
+@media (max-width: 600px) {
+
+  .map-wrapper {
+    position: relative;
+    left: 50%;
+    width: 100vw;
+    margin-left: -50vw;
+  }
+
+  .map-wrapper iframe {
+    width: 100%;
+    height: 78vh;
+    min-height: 580px;
+    border-radius: 0;
+  }
+
+  #legend-below-map {
+    padding: 14px;
+  }
+
+  #legend-below-map .legend-content {
+    columns: 2;
+    column-gap: 15px;
+    font-size: 0.78rem;
+  }
+
+  .map-fullscreen-link {
+    text-align: center;
+  }
+}
+</style>
+<div class="map-wrapper">
+<p><iframe id="invasive-map-frame" src="assets/invasive_parks_map.html" title="Interactive invasive species map"> </iframe></p>
+</div>
+<div class="map-fullscreen-link">
+<p><a href="assets/invasive_parks_map.html" target="_blank"> Open interactive map full screen ↗ </a></p>
+</div>
+<div id="legend-below-map">
+<div class="legend-title">
+Invasive Species Observations
+</div>
+<div id="external-map-legend" class="legend-content">
+<pre><code>Loading legend...</code></pre>
+</div>
+</div>
+<script>
+const mapFrame = document.getElementById("invasive-map-frame");
+
+mapFrame.addEventListener("load", function () {
+
+  try {
+
+    const iframeDocument =
+      mapFrame.contentDocument ||
+      mapFrame.contentWindow.document;
+
+    /* Leaflet legend created by addLegend() */
+    const mapLegend =
+      iframeDocument.querySelector(".info.legend") ||
+      iframeDocument.querySelector(".leaflet-control.legend");
+
+    const outsideLegend =
+      document.getElementById("external-map-legend");
+
+    if (mapLegend) {
+
+      /* Copy legend contents below map */
+      outsideLegend.innerHTML = mapLegend.innerHTML;
+
+      /* Remove/hide original legend from map */
+      mapLegend.style.display = "none";
+
+    } else {
+
+      outsideLegend.innerHTML =
+        "Legend unavailable. Tap an observation point to identify the species.";
+
+    }
+
+  } catch (error) {
+
+    document.getElementById("external-map-legend").innerHTML =
+      "Tap an observation point to identify the species.";
+
+  }
+
+});
+</script>
 </section>
 <section id="why-does-removing-invasive-vegetation-matter" class="level2">
 <h2 class="anchored" data-anchor-id="why-does-removing-invasive-vegetation-matter">Why Does Removing Invasive Vegetation Matter?</h2>
